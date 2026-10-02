@@ -571,7 +571,7 @@ h1, h2, h3 { font-weight: 700; color: var(--navy); }
 
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 26px;
 }
 
@@ -898,4 +898,17 @@ h1, h2, h3 { font-weight: 700; color: var(--navy); }
     font-size:14px;
     color:#cbd5e1;
 }
+.cert-card .cert-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #0066cc; /* Aap apne portfolio ke theme ke hisab se color badal sakte hain */
+    transition: transform 0.2s ease;
+}
 
+.cert-card a:hover .cert-btn {
+    transform: translateX(4px); /* Jab card par hover hoga toh arrow halka sa aage move karega */
+}
